@@ -1,5 +1,11 @@
 # Cliamp
 
+## ⚡ One-line install
+
+```sh
+omarchy plugin add https://github.com/RobbieUK1/cliamp-remote.git --enable
+```
+
 Bar widget for [cliamp](https://cliamp.stream), the terminal internet-radio
 player, for the Omarchy shell bar.
 
